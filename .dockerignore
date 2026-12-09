@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.git
+.local-storage
+*.log
+.DS_Store
+coverage
+.run

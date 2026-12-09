@@ -111,7 +111,10 @@ If moving this app standalone, drop Project 1 CSVs (`pakistani_clothing_videos_m
 npm run seed:phases
 ```
 
-### Step 4: Run Web App & Background Worker
+### Step 4: Deploy to a public URL
+See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for Render, VPS (Docker Compose), or Railway/Fly instructions.
+
+### Step 5: Run Web App & Background Worker (local)
 In Terminal 1 (Next.js App):
 ```bash
 npm run dev

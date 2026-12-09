@@ -1,0 +1,60 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Connect this repo in Render → New → Blueprint → apply render.yaml
+# After deploy, set APP_URL and GOOGLE_REDIRECT_URI to your Render web URL (see DEPLOYMENT.md).
+services:
+  - type: web
+    name: bazarix-phase4-web
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TOKEN_ENCRYPTION_KEY
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bazarix-phase4-db
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          name: bazarix-phase4-redis
+          type: keyvalue
+          property: connectionString
+      - key: USE_BULLMQ
+        value: "true"
+      - key: RUN_WORKER_IN_WEB
+        value: "true"
+      # Set to r2 + add R2_* keys before viva (free Cloudflare). local = smoke test only; files lost on redeploy.
+      - key: STORAGE_DRIVER
+        value: local
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET_NAME
+        sync: false
+
+  - type: keyvalue
+    name: bazarix-phase4-redis
+    plan: free
+    region: singapore
+    ipAllowList: []
+
+databases:
+  - name: bazarix-phase4-db
+    plan: free
+    region: singapore
