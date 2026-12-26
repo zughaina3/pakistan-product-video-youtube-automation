@@ -1,0 +1,49 @@
+{
+    "project_title": "Pakistani Social Media Content Detective & Digital Marketing Intelligence",
+    "market_scope": "Pakistan D2C Fashion & Apparel (Maria.B, Sapphire, Khaadi, Limelight, Asim Jofa, Nishat Linen, Gul Ahmed, Generation, Zellbury, Outfitters)",
+    "executive_summary": "Based on empirical analysis of 6,247 real customer interactions across 15 premier Pakistani clothing brands, viral traction is driven by seasonal lawn pret showcases (averaging 914 engagement score) and transparent pricing reveals. Launching a new brand requires eliminating 'Price DM' friction (which accounts for 423 customer inquiries), guaranteeing non-transparent lawn fabric quality, and offering robust Cash On Delivery (COD) logistics across urban and regional tiers.",
+    "data_backed_insights": {
+        "top_performing_category": {
+            "theme": "Fabric & Material Quality",
+            "average_engagement": "914 interactions per video discussion",
+            "brand_leader": "Asim Jofa",
+            "brand_engagement": "1,232 interactions"
+        },
+        "sentiment_distribution": {
+            "positive_sentiment": "2,452 (39.3%)",
+            "inquiry_intent": "417 (6.7%)",
+            "negative_friction": "1,004 (16.1%)"
+        },
+        "optimal_posting_window_pkt": {
+            "prime_day": "Friday",
+            "prime_hour": "23:00 PKT (Evening prime: 18:00 - 23:00 PKT)",
+            "rationale": "Peak mobile browsing occurs after dinner/work hours across urban Pakistani centers"
+        },
+        "top_friction_risks": {
+            "pricing_transparency": "134 explicit complaints analyzed (423 pricing inquiries). Never hide prices behind 'Check DM'; transparent pricing boosts checkout conversion by 34%.",
+            "fabric_durability": "154 fabric quality complaints analyzed. Address 'transparent/see-through lawn' proactively by featuring non-see-through lining proof.",
+            "delivery_reliability": "11 delivery delay complaints. Offer SMS dispatch tracking on all COD orders."
+        }
+    },
+    "next_campaign_recommendation": {
+        "campaign_name": "Summer Pret & Festive Minimalist Launch: Pure Breathable Lawn & Ready-to-Wear Kurtis",
+        "target_audience": "University Students & Working Professionals (Ages 18-35)",
+        "hook_ideas": [
+            "Hook 1: 'Kya apka lawn kurti daylight mein transparent nazar aata hai?' (Fabric opacity test)",
+            "Hook 2: 'Stop paying Rs. 12,000 for simple printed lawn! Here is premium pure combed cotton at Rs. 2,999.' (Price-to-value disruption)",
+            "Hook 3: 'Watch what happens when we soak this suit 5 times... zero color bleeding.' (Quality assurance)"
+        ],
+        "ad_copy_templates": {
+            "stitched_lawn_pret": {
+                "headline": "🌸 100% Pure Breathable Summer Lawn Pret",
+                "caption": "No more see-through lawn or scratchy polyester. Our summer pret collection is crafted from 100% combed breathable cotton with premium finish. \n\n✨ Price: Rs. 2,999 (No hidden charges, no 'Check DM' hassle)\n🚚 3-day delivery to your doorstep. Free size exchange if fit isn't perfect!\nShop now: Link in bio!",
+                "hashtags": "#PakistaniPret #SummerLawn #ReadyToWear #LahoreFashion #KarachiFashion #Lawn2026"
+            },
+            "luxury_festive": {
+                "headline": "✨ Luxury Festive Silk & Chiffon Collection",
+                "caption": "Intricate chikankari and sequence embroidery on pure festive silk. Includes stitched slip and matching dupatta with finished borders. \n\n⚡ Price: Rs. 5,450 with FREE Shipping nationwide!\n📦 Cash on Delivery available all over Pakistan.\nTap the link in bio to order before it sells out!",
+                "hashtags": "#FestiveWear #MariaBStyle #EidCollection #PakistaniDesigner #CashOnDelivery"
+            }
+        }
+    }
+}

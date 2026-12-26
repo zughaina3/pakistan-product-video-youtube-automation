@@ -30,6 +30,8 @@ services:
         value: "true"
       - key: RUN_WORKER_IN_WEB
         value: "true"
+      - key: SEED_ON_BOOT
+        value: "true"
       # Set to r2 + add R2_* keys before viva (free Cloudflare). local = smoke test only; files lost on redeploy.
       - key: STORAGE_DRIVER
         value: local
